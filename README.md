@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # Mivo Terrain
 
 Application mobile de collecte terrain conçue pour fonctionner sans réseau. Les fiches sont enregistrées sur l’appareil, puis envoyées vers une API lorsqu’une synchronisation est demandée.
